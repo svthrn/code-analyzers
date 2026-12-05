@@ -2,3 +2,8 @@
 node_modules/
 __pycache__/
 *.pyc
+report.md
+report*.docx
+report*.pdf
+defense.md
+build_report.py
