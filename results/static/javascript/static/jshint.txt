@@ -1,0 +1,11 @@
+experiments/javascript/static/app.js: line 161, col 7, Forgotten 'debugger' statement? (W087)
+experiments/javascript/static/app.js: line 300, col 5, Unreachable 'console' after 'return'. (W027)
+experiments/javascript/static/app.js: line 815, col 7, Misleading line break before '?'; readers may interpret this as an expression boundary. (W014)
+experiments/javascript/static/app.js: line 863, col 40, Functions declared within loops referencing an outer scoped variable may lead to confusing semantics. (setLightScenario) (W083)
+experiments/javascript/static/app.js: line 866, col 40, Functions declared within loops referencing an outer scoped variable may lead to confusing semantics. (setArScale) (W083)
+experiments/javascript/static/app.js: line 7, col 9, 'staticUnused' is defined but never used. (W098)
+experiments/javascript/static/app.js: line 156, col 5, 'staticUnknown' is not defined. (W117)
+experiments/javascript/static/app.js: line 157, col 17, 'console' is not defined. (W117)
+experiments/javascript/static/app.js: line 300, col 5, 'console' is not defined. (W117)
+
+9 errors

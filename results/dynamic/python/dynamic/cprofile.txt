@@ -1,0 +1,38 @@
+         7927 function calls (7750 primitive calls) in 0.108 seconds
+
+   Ordered by: cumulative time
+   List reduced from 344 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.108    0.108 run_dynamic_python.py:45(workload)
+        1    0.000    0.000    0.108    0.108 run_dynamic_python.py:41(<lambda>)
+        1    0.000    0.000    0.107    0.107 main.py:303(process_image)
+        1    0.000    0.000    0.081    0.081 main.py:101(_parse_date)
+        1    0.000    0.000    0.081    0.081 {built-in method strptime}
+      4/1    0.000    0.000    0.063    0.063 <frozen importlib._bootstrap>:1360(_find_and_load)
+      4/1    0.000    0.000    0.063    0.063 <frozen importlib._bootstrap>:1308(_find_and_load_unlocked)
+      4/1    0.000    0.000    0.061    0.061 <frozen importlib._bootstrap>:914(_load_unlocked)
+      3/1    0.000    0.000    0.061    0.061 <frozen importlib._bootstrap_external>:753(exec_module)
+      8/2    0.000    0.000    0.055    0.028 <frozen importlib._bootstrap>:483(_call_with_frames_removed)
+      3/1    0.000    0.000    0.055    0.055 {built-in method builtins.exec}
+        1    0.000    0.000    0.055    0.055 _strptime.py:1(<module>)
+       29    0.000    0.000    0.027    0.001 __init__.py:330(_compile)
+        5    0.000    0.000    0.027    0.005 _compiler.py:757(compile)
+        1    0.000    0.000    0.025    0.025 __init__.py:34(process_file)
+      5/3    0.001    0.000    0.024    0.008 exif_header.py:358(dump_ifd)
+    49/46    0.004    0.000    0.021    0.000 exif_header.py:282(_process_tag)
+        3    0.000    0.000    0.020    0.007 <frozen importlib._bootstrap_external>:826(get_code)
+        1    0.000    0.000    0.019    0.019 _strptime.py:343(__init__)
+        1    0.000    0.000    0.018    0.018 _strptime.py:812(_strptime_datetime_datetime)
+        1    0.000    0.000    0.018    0.018 _strptime.py:516(_strptime)
+        3    0.000    0.000    0.018    0.006 <frozen importlib._bootstrap_external>:509(_compile_bytecode)
+        1    0.000    0.000    0.017    0.017 _strptime.py:484(compile)
+        3    0.017    0.006    0.017    0.006 {built-in method marshal.loads}
+        1    0.000    0.000    0.017    0.017 __init__.py:287(compile)
+        5    0.000    0.000    0.014    0.003 _compiler.py:590(_code)
+      242    0.008    0.000    0.012    0.000 exif_header.py:69(s2n)
+        5    0.000    0.000    0.012    0.002 _parser.py:963(parse)
+     37/5    0.003    0.000    0.012    0.002 _compiler.py:39(_compile)
+     13/5    0.001    0.000    0.012    0.002 _parser.py:452(_parse_sub)
+
+

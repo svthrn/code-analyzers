@@ -1,0 +1,5 @@
+experiments/javascript/baseline/app.js: line 810, col 7, Misleading line break before '?'; readers may interpret this as an expression boundary. (W014)
+experiments/javascript/baseline/app.js: line 858, col 40, Functions declared within loops referencing an outer scoped variable may lead to confusing semantics. (setLightScenario) (W083)
+experiments/javascript/baseline/app.js: line 861, col 40, Functions declared within loops referencing an outer scoped variable may lead to confusing semantics. (setArScale) (W083)
+
+3 errors

@@ -1,0 +1,26 @@
+{
+  "current_bytes": 593992,
+  "peak_bytes": 750340,
+  "top_differences": [
+    "<frozen importlib._bootstrap_external>:511: size=309 KiB (+309 KiB), count=3265 (+3265), average=97 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/locale.py:1509: size=18.1 KiB (+18.1 KiB), count=2 (+2), average=9256 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/locale.py:891: size=12.8 KiB (+12.8 KiB), count=2 (+2), average=6528 B",
+    "<frozen importlib._bootstrap>:491: size=10064 B (+10064 B), count=160 (+160), average=63 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/enum.py:262: size=6536 B (+6536 B), count=38 (+38), average=172 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/enum.py:550: size=4896 B (+4896 B), count=14 (+14), average=350 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:115: size=4376 B (+4376 B), count=14 (+14), average=313 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/_strptime.py:68: size=3736 B (+3736 B), count=15 (+15), average=249 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:194: size=3324 B (+3324 B), count=14 (+14), average=237 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/locale.py:46: size=3264 B (+3264 B), count=1 (+1), average=3264 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:755: size=3096 B (+3096 B), count=17 (+17), average=182 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:330: size=3063 B (+3063 B), count=14 (+14), average=219 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/_strptime.py:340: size=2957 B (+2957 B), count=15 (+15), average=197 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:631: size=2941 B (+2941 B), count=15 (+15), average=196 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:610: size=2941 B (+2941 B), count=15 (+15), average=196 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:587: size=2856 B (+2856 B), count=13 (+13), average=220 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:96: size=2856 B (+2856 B), count=13 (+13), average=220 B",
+    "/workspace/code-analyzers/.venv/lib/python3.14/site-packages/exifread/core/exif_header.py:104: size=2845 B (+2845 B), count=73 (+73), average=39 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:651: size=2784 B (+2784 B), count=12 (+12), average=232 B",
+    "/scratch/tools/python/75ba150a0c1a7b444914d7cda3d8d174c4306605e57bfaa4d112c521183cb600/lib/python/lib/python3.14/calendar.py:450: size=2781 B (+2781 B), count=12 (+12), average=232 B"
+  ]
+}

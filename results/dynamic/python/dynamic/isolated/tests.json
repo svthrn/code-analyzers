@@ -1,0 +1,44 @@
+[
+  {
+    "name": "D1_размер_единица",
+    "passed": false,
+    "expected": "2.00 KB",
+    "actual": "4.00 KB"
+  },
+  {
+    "name": "D2_минуты_GPS",
+    "passed": false,
+    "expected": 10.5,
+    "actual": 10.3
+  },
+  {
+    "name": "D3_южная_широта",
+    "passed": false,
+    "expected": [
+      -10.0,
+      20.0
+    ],
+    "actual": [
+      10.0,
+      20.0
+    ]
+  },
+  {
+    "name": "пустые_GPS",
+    "passed": true,
+    "expected": [
+      null,
+      null
+    ],
+    "actual": [
+      null,
+      null
+    ]
+  },
+  {
+    "name": "EXIF_файл",
+    "passed": true,
+    "expected": "Canon_40D.jpg",
+    "actual": "Canon_40D.jpg"
+  }
+]

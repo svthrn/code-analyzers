@@ -1,0 +1,25 @@
+[
+  {
+    "name": "D1_граница_цены",
+    "passed": false,
+    "message": "Expected values to be strictly equal:\n\n0 !== 1\n"
+  },
+  {
+    "name": "D2_количество_товаров",
+    "passed": false,
+    "message": "Expected values to be strictly equal:\n\n1 !== 2\n"
+  },
+  {
+    "name": "D3_общая_стоимость",
+    "passed": false,
+    "message": "Expected values to be strictly equal:\n\n102 !== 200\n"
+  },
+  {
+    "name": "поиск_без_совпадений",
+    "passed": true
+  },
+  {
+    "name": "пустая_корзина",
+    "passed": true
+  }
+]

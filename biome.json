@@ -1,0 +1,1 @@
+{"$schema":"https://biomejs.dev/schemas/2.3.11/schema.json","files":{"ignoreUnknown":true},"linter":{"enabled":true,"rules":{"recommended":true}},"javascript":{"globals":["document","window","fetch","customElements","URL","URLSearchParams","navigator","console","qrcode"]}}

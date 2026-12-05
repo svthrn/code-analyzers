@@ -1,0 +1,10 @@
+{
+  "python": {
+    "source": "EXIF-metadata-analyzer/main.py",
+    "sha256": "91b87363b8885725574f6183fe5e6c3875c276d1cc64768263483231924af8a4"
+  },
+  "javascript": {
+    "source": "furniture-webar-shop/js/app.js",
+    "sha256": "b5f80c6ed353ae926fe765accd6477989ee3a2e55b2fedff6ad9fa309233ac7d"
+  }
+}

@@ -1,0 +1,38 @@
+         7927 function calls (7750 primitive calls) in 0.089 seconds
+
+   Ordered by: cumulative time
+   List reduced from 344 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.089    0.089 run_dynamic_python.py:45(workload)
+        1    0.000    0.000    0.089    0.089 run_dynamic_python.py:41(<lambda>)
+        1    0.000    0.000    0.089    0.089 main.py:303(process_image)
+        1    0.000    0.000    0.072    0.072 main.py:101(_parse_date)
+        1    0.000    0.000    0.072    0.072 {built-in method strptime}
+      4/1    0.000    0.000    0.056    0.056 <frozen importlib._bootstrap>:1360(_find_and_load)
+      4/1    0.000    0.000    0.056    0.056 <frozen importlib._bootstrap>:1308(_find_and_load_unlocked)
+      4/1    0.000    0.000    0.055    0.055 <frozen importlib._bootstrap>:914(_load_unlocked)
+      3/1    0.000    0.000    0.055    0.055 <frozen importlib._bootstrap_external>:753(exec_module)
+      8/2    0.000    0.000    0.051    0.026 <frozen importlib._bootstrap>:483(_call_with_frames_removed)
+      3/1    0.000    0.000    0.051    0.051 {built-in method builtins.exec}
+        1    0.000    0.000    0.051    0.051 _strptime.py:1(<module>)
+       29    0.000    0.000    0.025    0.001 __init__.py:330(_compile)
+        5    0.000    0.000    0.024    0.005 _compiler.py:757(compile)
+        1    0.000    0.000    0.018    0.018 _strptime.py:343(__init__)
+        3    0.000    0.000    0.017    0.006 <frozen importlib._bootstrap_external>:826(get_code)
+        1    0.000    0.000    0.016    0.016 _strptime.py:812(_strptime_datetime_datetime)
+        1    0.000    0.000    0.016    0.016 _strptime.py:516(_strptime)
+        1    0.000    0.000    0.016    0.016 _strptime.py:484(compile)
+        3    0.001    0.000    0.016    0.005 <frozen importlib._bootstrap_external>:509(_compile_bytecode)
+        1    0.000    0.000    0.016    0.016 __init__.py:287(compile)
+        1    0.000    0.000    0.016    0.016 __init__.py:34(process_file)
+        3    0.015    0.005    0.015    0.005 {built-in method marshal.loads}
+      5/3    0.000    0.000    0.015    0.005 exif_header.py:358(dump_ifd)
+    49/46    0.002    0.000    0.013    0.000 exif_header.py:282(_process_tag)
+        5    0.000    0.000    0.012    0.002 _compiler.py:590(_code)
+        5    0.000    0.000    0.012    0.002 _parser.py:963(parse)
+        7    0.000    0.000    0.012    0.002 _strptime.py:446(pattern)
+        1    0.000    0.000    0.011    0.011 calendar.py:1(<module>)
+       28    0.000    0.000    0.011    0.000 __init__.py:183(sub)
+
+

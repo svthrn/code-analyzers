@@ -1,0 +1,162 @@
+[
+  {
+    "language": "python",
+    "version": "baseline",
+    "tool": "pylint",
+    "exit": 28,
+    "command": [
+      ".venv/bin/pylint",
+      "--output-format=json",
+      "--score=n",
+      "experiments/python/baseline/main.py"
+    ]
+  },
+  {
+    "language": "python",
+    "version": "baseline",
+    "tool": "ruff",
+    "exit": 1,
+    "command": [
+      "ruff",
+      "check",
+      "--isolated",
+      "--select=E,F,B,S",
+      "--output-format=json",
+      "experiments/python/baseline/main.py"
+    ]
+  },
+  {
+    "language": "python",
+    "version": "baseline",
+    "tool": "bandit",
+    "exit": 1,
+    "command": [
+      ".venv/bin/bandit",
+      "-f",
+      "json",
+      "-q",
+      "experiments/python/baseline/main.py"
+    ]
+  },
+  {
+    "language": "python",
+    "version": "static",
+    "tool": "pylint",
+    "exit": 30,
+    "command": [
+      ".venv/bin/pylint",
+      "--output-format=json",
+      "--score=n",
+      "experiments/python/static/main.py"
+    ]
+  },
+  {
+    "language": "python",
+    "version": "static",
+    "tool": "ruff",
+    "exit": 1,
+    "command": [
+      "ruff",
+      "check",
+      "--isolated",
+      "--select=E,F,B,S",
+      "--output-format=json",
+      "experiments/python/static/main.py"
+    ]
+  },
+  {
+    "language": "python",
+    "version": "static",
+    "tool": "bandit",
+    "exit": 1,
+    "command": [
+      ".venv/bin/bandit",
+      "-f",
+      "json",
+      "-q",
+      "experiments/python/static/main.py"
+    ]
+  },
+  {
+    "language": "javascript",
+    "version": "baseline",
+    "tool": "eslint",
+    "exit": 0,
+    "command": [
+      "node_modules/.bin/eslint",
+      "--config",
+      "eslint.config.cjs",
+      "--format",
+      "json",
+      "experiments/javascript/baseline/app.js"
+    ]
+  },
+  {
+    "language": "javascript",
+    "version": "baseline",
+    "tool": "jshint",
+    "exit": 2,
+    "command": [
+      "node_modules/.bin/jshint",
+      "--config",
+      "jshint.json",
+      "--verbose",
+      "experiments/javascript/baseline/app.js"
+    ]
+  },
+  {
+    "language": "javascript",
+    "version": "baseline",
+    "tool": "biome",
+    "exit": 0,
+    "command": [
+      "node_modules/.bin/biome",
+      "lint",
+      "--config-path=biome.json",
+      "--reporter=json",
+      "--max-diagnostics=1000",
+      "experiments/javascript/baseline/app.js"
+    ]
+  },
+  {
+    "language": "javascript",
+    "version": "static",
+    "tool": "eslint",
+    "exit": 1,
+    "command": [
+      "node_modules/.bin/eslint",
+      "--config",
+      "eslint.config.cjs",
+      "--format",
+      "json",
+      "experiments/javascript/static/app.js"
+    ]
+  },
+  {
+    "language": "javascript",
+    "version": "static",
+    "tool": "jshint",
+    "exit": 2,
+    "command": [
+      "node_modules/.bin/jshint",
+      "--config",
+      "jshint.json",
+      "--verbose",
+      "experiments/javascript/static/app.js"
+    ]
+  },
+  {
+    "language": "javascript",
+    "version": "static",
+    "tool": "biome",
+    "exit": 1,
+    "command": [
+      "node_modules/.bin/biome",
+      "lint",
+      "--config-path=biome.json",
+      "--reporter=json",
+      "--max-diagnostics=1000",
+      "experiments/javascript/static/app.js"
+    ]
+  }
+]

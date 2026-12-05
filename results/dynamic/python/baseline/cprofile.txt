@@ -1,0 +1,38 @@
+         7977 function calls (7799 primitive calls) in 0.242 seconds
+
+   Ordered by: cumulative time
+   List reduced from 360 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.241    0.241 run_dynamic_python.py:45(workload)
+        1    0.000    0.000    0.241    0.241 run_dynamic_python.py:41(<lambda>)
+        1    0.000    0.000    0.241    0.241 main.py:303(process_image)
+        1    0.000    0.000    0.225    0.225 main.py:101(_parse_date)
+        1    0.000    0.000    0.225    0.225 {built-in method strptime}
+      4/1    0.000    0.000    0.211    0.211 <frozen importlib._bootstrap>:1360(_find_and_load)
+      4/1    0.000    0.000    0.211    0.211 <frozen importlib._bootstrap>:1308(_find_and_load_unlocked)
+      4/1    0.000    0.000    0.210    0.210 <frozen importlib._bootstrap>:914(_load_unlocked)
+      3/1    0.000    0.000    0.210    0.210 <frozen importlib._bootstrap_external>:753(exec_module)
+     10/3    0.001    0.000    0.207    0.069 <frozen importlib._bootstrap>:483(_call_with_frames_removed)
+        3    0.000    0.000    0.176    0.059 <frozen importlib._bootstrap_external>:826(get_code)
+        2    0.000    0.000    0.163    0.081 <frozen importlib._bootstrap_external>:818(source_to_code)
+        2    0.162    0.081    0.162    0.081 {built-in method builtins.compile}
+      3/1    0.000    0.000    0.138    0.138 {built-in method builtins.exec}
+        1    0.000    0.000    0.138    0.138 _strptime.py:1(<module>)
+       29    0.000    0.000    0.022    0.001 __init__.py:330(_compile)
+        5    0.000    0.000    0.021    0.004 _compiler.py:757(compile)
+        1    0.000    0.000    0.015    0.015 _strptime.py:343(__init__)
+        1    0.000    0.000    0.014    0.014 _strptime.py:812(_strptime_datetime_datetime)
+        1    0.000    0.000    0.014    0.014 _strptime.py:516(_strptime)
+        1    0.000    0.000    0.014    0.014 _strptime.py:484(compile)
+        1    0.000    0.000    0.014    0.014 __init__.py:287(compile)
+        1    0.000    0.000    0.012    0.012 __init__.py:34(process_file)
+        5    0.000    0.000    0.011    0.002 _compiler.py:590(_code)
+        1    0.000    0.000    0.011    0.011 calendar.py:1(<module>)
+      5/3    0.000    0.000    0.011    0.004 exif_header.py:358(dump_ifd)
+       16    0.001    0.000    0.010    0.001 {built-in method builtins.__build_class__}
+     37/5    0.003    0.000    0.010    0.002 _compiler.py:39(_compile)
+    49/46    0.002    0.000    0.010    0.000 exif_header.py:282(_process_tag)
+        7    0.000    0.000    0.009    0.001 _strptime.py:446(pattern)
+
+

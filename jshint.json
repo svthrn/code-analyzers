@@ -1,0 +1,9 @@
+{
+  "esversion": 11,
+  "browser": true,
+  "undef": true,
+  "unused": true,
+  "eqeqeq": true,
+  "maxerr": 1000,
+  "globals": { "qrcode": false, "customElements": false }
+}

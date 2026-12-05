@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "name": "code-analyzers-practice",
+  "version": "1.0.0",
+  "description": "Инструменты анализа практической работы",
+  "devDependencies": {
+    "@biomejs/biome": "2.3.11",
+    "eslint": "9.39.2",
+    "jshint": "2.13.6"
+  }
+}

@@ -1,0 +1,1095 @@
+[
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 12,
+      "row": 6
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 7
+          },
+          "location": {
+            "column": 1,
+            "row": 6
+          }
+        }
+      ],
+      "message": "Remove unused import: `math`"
+    },
+    "location": {
+      "column": 8,
+      "row": 6
+    },
+    "message": "`math` imported but unused",
+    "name": "unused-import",
+    "noqa_row": 6,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "F401",
+    "end_location": {
+      "column": 12,
+      "row": 8
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": {
+      "applicability": "safe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 9
+          },
+          "location": {
+            "column": 1,
+            "row": 8
+          }
+        }
+      ],
+      "message": "Remove unused import: `time`"
+    },
+    "location": {
+      "column": 8,
+      "row": 8
+    },
+    "message": "`time` imported but unused",
+    "name": "unused-import",
+    "noqa_row": 8,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-import"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 90,
+      "row": 14
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 14
+    },
+    "message": "Line too long (89 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 14,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "S307",
+    "end_location": {
+      "column": 16,
+      "row": 23
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 23
+    },
+    "message": "Use of possibly insecure function; consider using `ast.literal_eval`",
+    "name": "suspicious-eval-usage",
+    "noqa_row": 23,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/suspicious-eval-usage"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 68,
+      "row": 32
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 67,
+      "row": 32
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 32,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 69,
+      "row": 33
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 68,
+      "row": 33
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 33,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "F841",
+    "end_location": {
+      "column": 17,
+      "row": 41
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 42
+          },
+          "location": {
+            "column": 1,
+            "row": 41
+          }
+        }
+      ],
+      "message": "Remove assignment to unused variable `unused_limit`"
+    },
+    "location": {
+      "column": 5,
+      "row": 41
+    },
+    "message": "Local variable `unused_limit` is assigned to but never used",
+    "name": "unused-variable",
+    "noqa_row": 41,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+  },
+  {
+    "cell": null,
+    "code": "F821",
+    "end_location": {
+      "column": 21,
+      "row": 43
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 43
+    },
+    "message": "Undefined name `unknown_unit`",
+    "name": "undefined-name",
+    "noqa_row": 43,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/undefined-name"
+  },
+  {
+    "cell": null,
+    "code": "S101",
+    "end_location": {
+      "column": 11,
+      "row": 48
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 5,
+      "row": 48
+    },
+    "message": "Use of `assert` detected",
+    "name": "assert",
+    "noqa_row": 48,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/assert"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 93,
+      "row": 79
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 79
+    },
+    "message": "Line too long (92 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 79,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 102,
+      "row": 80
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 80
+    },
+    "message": "Line too long (101 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 80,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 98,
+      "row": 82
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 82
+    },
+    "message": "Line too long (97 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 82,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 118,
+      "row": 84
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 84
+    },
+    "message": "Line too long (117 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 84,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 101,
+      "row": 88
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 88
+    },
+    "message": "Line too long (100 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 88,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 95,
+      "row": 90
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 90
+    },
+    "message": "Line too long (94 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 90,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 108,
+      "row": 92
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 92
+    },
+    "message": "Line too long (107 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 92,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 114,
+      "row": 96
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 96
+    },
+    "message": "Line too long (113 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 96,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 112,
+      "row": 99
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 99
+    },
+    "message": "Line too long (111 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 99,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 93,
+      "row": 101
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 101
+    },
+    "message": "Line too long (92 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 101,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 25,
+      "row": 106
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 24,
+      "row": 106
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 106,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 103,
+      "row": 120
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 120
+    },
+    "message": "Line too long (102 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 120,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 116,
+      "row": 121
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 121
+    },
+    "message": "Line too long (115 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 121,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 104,
+      "row": 124
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 88,
+      "row": 124
+    },
+    "message": "Line too long (104 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 124,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 104,
+      "row": 131
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 131
+    },
+    "message": "Line too long (103 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 131,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 102,
+      "row": 140
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 140
+    },
+    "message": "Line too long (101 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 140,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 91,
+      "row": 161
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 161
+    },
+    "message": "Line too long (90 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 161,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 95,
+      "row": 168
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 168
+    },
+    "message": "Line too long (94 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 168,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 100,
+      "row": 169
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 88,
+      "row": 169
+    },
+    "message": "Line too long (100 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 169,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 103,
+      "row": 171
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 88,
+      "row": 171
+    },
+    "message": "Line too long (103 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 171,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 92,
+      "row": 179
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 179
+    },
+    "message": "Line too long (91 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 179,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 112,
+      "row": 182
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 182
+    },
+    "message": "Line too long (111 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 182,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 111,
+      "row": 186
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 186
+    },
+    "message": "Line too long (110 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 186,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 99,
+      "row": 200
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 200
+    },
+    "message": "Line too long (98 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 200,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 103,
+      "row": 227
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 227
+    },
+    "message": "Line too long (102 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 227,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 95,
+      "row": 229
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 229
+    },
+    "message": "Line too long (94 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 229,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 26,
+      "row": 255
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 25,
+      "row": 255
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 255,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 31,
+      "row": 262
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 30,
+      "row": 262
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 262,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 46,
+      "row": 269
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 45,
+      "row": 269
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 269,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 23,
+      "row": 321
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 22,
+      "row": 321
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 321,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 34,
+      "row": 325
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 33,
+      "row": 325
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 325,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 24,
+      "row": 328
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 23,
+      "row": 328
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 328,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "S110",
+    "end_location": {
+      "column": 17,
+      "row": 336
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 335
+    },
+    "message": "`try`-`except`-`pass` detected, consider logging the exception",
+    "name": "try-except-pass",
+    "noqa_row": 335,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/try-except-pass"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 31,
+      "row": 367
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 30,
+      "row": 367
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 367,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 21,
+      "row": 371
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 20,
+      "row": 371
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 371,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 24,
+      "row": 380
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 23,
+      "row": 380
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 380,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "S110",
+    "end_location": {
+      "column": 17,
+      "row": 405
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 9,
+      "row": 404
+    },
+    "message": "`try`-`except`-`pass` detected, consider logging the exception",
+    "name": "try-except-pass",
+    "noqa_row": 404,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/try-except-pass"
+  },
+  {
+    "cell": null,
+    "code": "S110",
+    "end_location": {
+      "column": 21,
+      "row": 420
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 13,
+      "row": 419
+    },
+    "message": "`try`-`except`-`pass` detected, consider logging the exception",
+    "name": "try-except-pass",
+    "noqa_row": 419,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/try-except-pass"
+  },
+  {
+    "cell": null,
+    "code": "E701",
+    "end_location": {
+      "column": 32,
+      "row": 426
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 31,
+      "row": 426
+    },
+    "message": "Multiple statements on one line (colon)",
+    "name": "multiple-statements-on-one-line-colon",
+    "noqa_row": 426,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/multiple-statements-on-one-line-colon"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 105,
+      "row": 427
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 427
+    },
+    "message": "Line too long (104 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 427,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 98,
+      "row": 432
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 432
+    },
+    "message": "Line too long (97 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 432,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 112,
+      "row": 434
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 434
+    },
+    "message": "Line too long (111 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 434,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 123,
+      "row": 545
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 545
+    },
+    "message": "Line too long (122 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 560,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 91,
+      "row": 546
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 546
+    },
+    "message": "Line too long (90 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 560,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 110,
+      "row": 570
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 570
+    },
+    "message": "Line too long (109 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 570,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  },
+  {
+    "cell": null,
+    "code": "E501",
+    "end_location": {
+      "column": 91,
+      "row": 578
+    },
+    "filename": "/workspace/code-analyzers/experiments/python/static/main.py",
+    "fix": null,
+    "location": {
+      "column": 89,
+      "row": 578
+    },
+    "message": "Line too long (90 > 88)",
+    "name": "line-too-long",
+    "noqa_row": 584,
+    "severity": "error",
+    "url": "https://docs.astral.sh/ruff/rules/line-too-long"
+  }
+]
